@@ -14,3 +14,17 @@ You can enable the repo via dnf:
 * sudo dnf update
 * sudo dnf install shadowsocks-qt5
 ***
+You may need to install a dnf plugin via the command below, before you can enable copr repo using dnf.
+
+***
+sudo dnf install dnf-plugins-core
+***
+
+
+If your distribution doesn't have dnf, you can download the corresponding yum repo from Copr and put it under /etc/yum.repos.d/, then install shadowsocks-qt5 via yum:
+
+***
+* sudo yum update
+* sudo yum install shadowsocks-qt5
+
+***
