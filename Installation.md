@@ -10,7 +10,7 @@ The Copr builds RPMs for latest Fedora and RHEL 7. If you're using other RHEL-ba
 You can enable the repo via dnf:
 
 ***
-sudo dnf copr enable librehat/shadowsocks
-sudo dnf update
-sudo dnf install shadowsocks-qt5
+* sudo dnf copr enable librehat/shadowsocks
+* sudo dnf update
+* sudo dnf install shadowsocks-qt5
 ***
