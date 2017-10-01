@@ -17,7 +17,7 @@ You can enable the repo via dnf:
 You may need to install a dnf plugin via the command below, before you can enable copr repo using dnf.
 
 ***
-sudo dnf install dnf-plugins-core
+* sudo dnf install dnf-plugins-core
 ***
 
 
